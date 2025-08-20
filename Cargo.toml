@@ -2,7 +2,7 @@
 name = "slip132-parser"
 version = "0.1.0"
 edition = "2024"
-description = "Implementation of parser for SLIP-132."
+description = "Implementation of SLIP-132 parser."
 authors = ["Yuki Kishimoto <yukikishimoto@protonmail.com>"]
 homepage = "https://github.com/shadowylab/spli132-parser"
 repository = "https://github.com/shadowylab/spli132-parser.git"

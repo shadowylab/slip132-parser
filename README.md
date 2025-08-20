@@ -1,8 +1,8 @@
-# SLIP-132
+# SLIP-132 parser
 
 ## Description
 
-Implementation of [SLIP-132](https://github.com/satoshilabs/slips/blob/master/slip-0132.md).
+Implementation of [SLIP-132](https://github.com/satoshilabs/slips/blob/master/slip-0132.md) parser.
 
 ## License
 
